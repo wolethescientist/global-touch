@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir \"c:\\\\Users\\\\david\\\\estatetrack\\\\app\" -Recurse -Name)",
+      "Bash(python3 \"C:\\\\Users\\\\david\\\\.claude\\\\skills\\\\ui-ux-pro-max\\\\scripts\\\\search.py\" \"real estate property listings luxury professional\" --design-system -p \"EstateTrack\" -f markdown)",
+      "Bash(python3 \"C:\\\\Users\\\\david\\\\.claude\\\\skills\\\\ui-ux-pro-max\\\\scripts\\\\search.py\" \"hero search bar property listing luxury\" --domain landing)",
+      "Bash(python3 \"C:\\\\Users\\\\david\\\\.claude\\\\skills\\\\ui-ux-pro-max\\\\scripts\\\\search.py\" \"real estate property\" --domain color)",
+      "Bash(python3 \"C:\\\\Users\\\\david\\\\.claude\\\\skills\\\\ui-ux-pro-max\\\\scripts\\\\search.py\" \"nextjs tailwind responsive\" --stack nextjs)",
+      "PowerShell(if \\(-not \\(Test-Path \"c:\\\\Users\\\\david\\\\estatetrack\\\\public\"\\)\\) { New-Item -ItemType Directory -Path \"c:\\\\Users\\\\david\\\\estatetrack\\\\public\" }; Copy-Item \"c:\\\\Users\\\\david\\\\estatetrack\\\\global logo.jpeg\" \"c:\\\\Users\\\\david\\\\estatetrack\\\\public\\\\global-logo.jpeg\" -Force; Write-Host \"Done\")"
+    ]
+  }
+}
